@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { Activity, ArrowDownRight, ArrowRight, ArrowUpRight, BarChart3, Bell, Check, ChevronDown, ChevronRight, CircleHelp, FileChartColumnIncreasing, Menu, MoveUpRight, Search, Shield, Sparkles } from 'lucide-react';
 import './style.css';
+import './dashboard-layout.css';
 import DashboardView from './Dashboard.jsx';
 
 const signals=[['THYAO','Türk Hava Yolları','312,50','+2,41%','Olumlu','up'],['ASELS','Aselsan','61,25','+1,16%','İzle','up'],['TUPRS','Tüpraş','168,90','−0,83%','Temkinli','down']];
